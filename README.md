@@ -10,6 +10,7 @@ Key takeaways:
 * Target distribution: **700 good / 300 bad** (70% / 30%)
 * Final selected model: **Random Forest** (saved as `random_forest_credit_model.pkl`)
 * Deployable Streamlit app: `app.py`
+* LINK : https://credit-risk-modeling-ml-ds.streamlit.app/
 
 ---
 
